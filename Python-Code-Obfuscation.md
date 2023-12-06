@@ -33,3 +33,4 @@ There are two types of projects :
     ```
 
 [Method](https://pyarmor.readthedocs.io/en/stable/tutorial/obfuscation.html#copying-package-data-files)
+[Method](https://pyarmor.readthedocs.io/en/latest/tutorial/getting-started.html#content)
